@@ -9,19 +9,19 @@ class Marfa < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/withmarfa/marfa/releases/download/v0.0.122/marfa-0.0.122-darwin-arm64.tar.gz"
-      sha256 "002ea77ff8f5ab3e6a5791f42a0a13514199dde5774e3f4d26f5a2e99fb0183e"
+      url "https://github.com/withmarfa/marfa/releases/download/v0.0.123/marfa-0.0.123-darwin-arm64.tar.gz"
+      sha256 "aa6cbfac7c939a4cd5dcd96f2472df8864bde6b7345d59e50c61759daec4c633"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/withmarfa/marfa/releases/download/v0.0.122/marfa-0.0.122-linux-aarch64.tar.gz"
-      sha256 "c46f636b2206c2b784a3431e5cdb516bb2d927a320368335d84d221e1fb0c236"
+      url "https://github.com/withmarfa/marfa/releases/download/v0.0.123/marfa-0.0.123-linux-aarch64.tar.gz"
+      sha256 "cae1087cbf0901e1574357d444d9551530b06dddd2fcfae2ef5ff7cc7d3283cc"
     end
     on_intel do
-      url "https://github.com/withmarfa/marfa/releases/download/v0.0.122/marfa-0.0.122-linux-x86_64.tar.gz"
-      sha256 "4f4695742765eaae35f5e23eef39bb86366796f7bc8abaa464fca55795800af9"
+      url "https://github.com/withmarfa/marfa/releases/download/v0.0.123/marfa-0.0.123-linux-x86_64.tar.gz"
+      sha256 "53c6b7005cbd086c21505b2c35c57eed857a7e962e010fb1867a3846e7a963e3"
     end
   end
 
